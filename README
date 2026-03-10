@@ -1,0 +1,14 @@
+# LibroLura - Sistema de gestion de libro y autores.
+
+## Descripcion del Proyecto
+
+LibroLura es una aplicacion de consola desarrollada en Java con Spring Boot que permite a los usuarios explorar, buscar y gestionar informacion sobre libros.
+
+## Funcionalidades
+
+- Busqueda de libros por titulo.
+- Listado de libros registrados.
+- Listado de autores registrados.
+- Consulta de autores vivos en un año especifico.
+- Listado de libros por idioma.
+- Persistencia de datos en postdreSQL.
